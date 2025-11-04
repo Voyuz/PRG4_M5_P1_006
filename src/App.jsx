@@ -9,6 +9,7 @@ function App() {
             alignItems: "center",
             justifyContent: "center",
             height: "100vh",
+            width: "100vw",
             background: "linear-gradient(to bottom right, #6a11cb, #2575fc)",
             color: "#fff",
             fontFamily: "Poppins, sans-serif",
